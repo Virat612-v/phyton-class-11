@@ -1,0 +1,2 @@
+File in writing mode....Hi! I am Virat. I am 12 years old
+ File in append mode....Hi! I am Virat. I am 12 years old
